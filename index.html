@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn stock market basics, chart reading and risk management in simple English and Hindi." />
+  <title>Stock Learners | Stock Market Learning</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '2148919715745512');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=2148919715745512&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root { --blue:#286bd6; --blue2:#164fb4; --ink:#17243b; --muted:#64748b; --line:#e7edf6; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; padding:28px 16px; min-height:100vh;
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color:var(--ink);
+      background:radial-gradient(circle at 50% 0%, #eaf2ff 0, #f7f9fd 42%, #eef3fa 100%);
+    }
+    .wrap { width:100%; max-width:590px; margin:0 auto; }
+    .card {
+      background:rgba(255,255,255,.94); border:1px solid rgba(222,231,244,.95);
+      border-radius:28px; padding:30px 25px 22px; text-align:center;
+      box-shadow:0 22px 65px rgba(34,66,120,.10);
+    }
+    .status {
+      display:inline-flex; align-items:center; gap:9px; padding:8px 14px;
+      border:1px solid #e5ebf3; border-radius:99px; color:#34445c;
+      font-size:13px; font-weight:700; background:#fff;
+    }
+    .dot { width:9px; height:9px; background:#20b66b; border-radius:50%; box-shadow:0 0 0 4px #e6f8ef; }
+    .avatar {
+      width:126px; height:126px; border-radius:50%; margin:22px auto 14px;
+      padding:5px; background:linear-gradient(135deg,#d946ef,#3578e5,#21b6d7);
+    }
+    .avatar-inner {
+      width:100%; height:100%; border-radius:50%; display:grid; place-items:center;
+      background:linear-gradient(145deg,#eaf1ff,#cddcf7); border:4px solid white;
+      color:#2858a9; font-size:38px; font-weight:850; letter-spacing:-2px;
+    }
+    h1 { font-size:34px; line-height:1.12; margin:8px 0 7px; letter-spacing:-1.2px; }
+    .verified { color:#2784d8; font-size:21px; vertical-align:3px; }
+    .sub { color:#5c6a80; font-weight:650; font-size:15px; }
+    .tagline { color:#2458ae; font-size:21px; font-weight:850; margin:22px 0 20px; line-height:1.35; }
+    .join {
+      display:flex; align-items:center; justify-content:center; gap:12px;
+      width:100%; padding:19px 16px; border-radius:18px; color:white;
+      background:linear-gradient(110deg,#36a9e9,#2464d2 70%,#315bd0);
+      text-decoration:none; font-weight:900; font-size:17px; letter-spacing:.4px;
+      box-shadow:0 12px 25px rgba(38,105,211,.24); transition:transform .18s, box-shadow .18s;
+    }
+    .join:hover { transform:translateY(-2px); box-shadow:0 16px 28px rgba(38,105,211,.30); }
+    .telegram { width:27px; height:27px; display:inline-grid; place-items:center; border-radius:50%; background:rgba(255,255,255,.2); }
+    .features { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:24px 0 18px; }
+    .feature { padding:12px 5px; border-radius:14px; background:#f5f8fe; color:#2764b9; font-weight:850; }
+    .feature small { display:block; color:#718096; font-size:12px; font-weight:600; margin-top:4px; }
+    .topics { text-align:left; border:1px solid var(--line); border-radius:18px; overflow:hidden; background:#fff; }
+    .topic { display:flex; align-items:center; gap:13px; padding:14px 15px; border-bottom:1px solid #edf1f7; }
+    .topic:last-child { border-bottom:0; }
+    .ico { flex:0 0 39px; height:39px; display:grid; place-items:center; border-radius:12px; background:#edf4ff; font-size:19px; }
+    .topic strong { display:block; font-size:15px; }
+    .topic span { display:block; color:#758196; font-size:13px; margin-top:2px; }
+    .disclaimer { color:#748095; font-size:11px; line-height:1.55; margin:20px 6px 0; }
+    .footer { color:#8490a2; font-size:11px; text-align:center; margin:16px 0 0; }
+    @media (max-width:420px) {
+      body { padding:14px 10px; }
+      .card { padding:23px 16px 18px; border-radius:22px; }
+      h1 { font-size:30px; }
+      .tagline { font-size:19px; }
+      .join { font-size:15px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <div class="status"><span class="dot"></span> Telegram Channel Active</div>
+
+      <!-- Replace this initials avatar with Gautam's approved profile photo if available. -->
+      <div class="avatar" aria-label="Stock Learners profile placeholder">
+        <div class="avatar-inner">GJ</div>
+      </div>
+
+      <h1>Stock Learners <span class="verified" aria-label="verified">●</span></h1>
+      <div class="sub">Stock Market Learning · English + हिंदी</div>
+      <div class="tagline">शेयर बाजार सीखें — आसान भाषा में</div>
+
+      <a class="join" href="https://t.me/+0nxt6pmHE6QzNjI1" target="_blank" rel="noopener noreferrer"
+         onclick="if (typeof fbq === 'function') { fbq('trackCustom', 'TelegramJoinClick', {channel_name: 'Stock Learners Telegram'}); }">
+        <span class="telegram">➤</span>
+        JOIN TELEGRAM CHANNEL
+        <span aria-hidden="true">→</span>
+      </a>
+
+      <div class="features">
+        <div class="feature">Daily<small>Updates</small></div>
+        <div class="feature">EN + हिंदी<small>Language</small></div>
+        <div class="feature">Simple<small>Explanations</small></div>
+      </div>
+
+      <div class="topics">
+        <div class="topic">
+          <div class="ico">📊</div>
+          <div><strong>Nifty &amp; BankNifty Basics</strong><span>निफ्टी और बैंकनिफ्टी की समझ</span></div>
+        </div>
+        <div class="topic">
+          <div class="ico">📈</div>
+          <div><strong>Chart &amp; Price Action</strong><span>चार्ट और प्राइस एक्शन</span></div>
+        </div>
+        <div class="topic">
+          <div class="ico">🛡️</div>
+          <div><strong>Risk Management</strong><span>रिस्क मैनेजमेंट सीखें</span></div>
+        </div>
+      </div>
+
+      <p class="disclaimer">
+        Disclaimer: For educational purposes only. This channel does not provide
+        personalized investment advice. Trading involves market risk. Verify all
+        information independently before making financial decisions.
+      </p>
+    </section>
+    <div class="footer">© Stock Learners · Stock Market Learning</div>
+  </main>
+</body>
+</html>
